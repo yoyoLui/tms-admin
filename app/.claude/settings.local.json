@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(superpowers:systematic-debugging)",
+      "Bash(pnpm --version)",
+      "Bash(npm --version)",
+      "Bash(Get-ChildItem \"D:\\\\My_code\\\\node\\\\物流管理系统资料\\\\v0\\\\vite版本的v0\\\\tms-admin\\\\app\" -Force)",
+      "Bash(Select-Object Name)",
+      "Bash(pnpm config *)",
+      "Bash(pnpm view *)"
+    ]
+  }
+}
